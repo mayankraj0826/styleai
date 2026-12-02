@@ -1,0 +1,226 @@
+{
+  "$schema": "StyleAI-RuleMatrix-v1.0",
+  "version": "1.0.0",
+  "description": "Rule matrix mapping [Undertone + Body Shape + Occasion] to fashion styling recommendations.",
+  "rules": {
+    "Warm__Hourglass__Wedding": {
+      "palette": {
+        "primary": ["#D4AF37", "#C8813A", "#8B4513", "#E07A5F"],
+        "secondary": ["#FFFACD", "#FDF5E6", "#F4F1DE"],
+        "avoid": ["#C0C0C0", "#7B68EE", "#4169E1"]
+      },
+      "silhouettes": {
+        "recommended": ["Fit-and-Flare", "A-Line Gown", "Wrap Saree / Lehengas"],
+        "necklines": ["V-Neck", "Sweetheart", "Off-Shoulder"],
+        "avoid": ["Boxy Shift Dress", "High Turtleneck"]
+      },
+      "fabrics": ["Silk", "Satin", "Chiffon", "Georgette"],
+      "accessories": {
+        "jewelry_tone": "Gold / Antique Brass",
+        "bag_style": "Embellished Clutch",
+        "footwear": ["Strappy Gold Heels", "Block Heels"]
+      },
+      "styling_tip": "Highlight your waist with a belted saree or fitted choli. Warm gold and rich rust hues will make your skin radiance pop."
+    },
+
+    "Warm__Hourglass__Interview": {
+      "palette": {
+        "primary": ["#2C3E50", "#4A3B32", "#5C4033"],
+        "secondary": ["#F5E6D3", "#FFF8DC"],
+        "avoid": ["#FF007F", "#00FFFF"]
+      },
+      "silhouettes": {
+        "recommended": ["Tailored Blazer & Trousers", "Wrap Dress", "Structured Kurta"],
+        "necklines": ["Collared", "Modest V-Neck"],
+        "avoid": ["Plunging Necklines", "Oversized Fit"]
+      },
+      "fabrics": ["Cotton Blend", "Fine Wool", "Crepe"],
+      "accessories": {
+        "jewelry_tone": "Subtle Gold Studs",
+        "bag_style": "Structured Leather Tote",
+        "footwear": ["Closed-Toe Pumps", "Loafers"]
+      },
+      "styling_tip": "A tailored single-breasted blazer accentuates your waist while maintaining professional elegance."
+    },
+
+    "Warm__Hourglass__Casual": {
+      "palette": {
+        "primary": ["#E07A5F", "#D4A373", "#6B705C"],
+        "secondary": ["#FAEDCD", "#FEFAE0"],
+        "avoid": ["#4A0E17"]
+      },
+      "silhouettes": {
+        "recommended": ["Belted Denim Dress", "High-Waist Jeans & Fitted Tee", "Wrap Top"],
+        "necklines": ["V-Neck", "Scoop Neck"],
+        "avoid": ["Baggy Hoodies", "Straight Unfitted Tunic"]
+      },
+      "fabrics": ["Soft Cotton", "Denim", "Knit"],
+      "accessories": {
+        "jewelry_tone": "Gold Hoops",
+        "bag_style": "Crossbody Bag",
+        "footwear": ["White Sneakers", "Ankle Boots"]
+      },
+      "styling_tip": "Tuck tops into high-waisted jeans to show off balanced proportions."
+    },
+
+    "Cool__Pear__Wedding": {
+      "palette": {
+        "primary": ["#4A0E17", "#191970", "#4B0082", "#708090"],
+        "secondary": ["#F0F8FF", "#E6E6FA", "#F5F5F5"],
+        "avoid": ["#FF7F50", "#FFD700", "#FF6347"]
+      },
+      "silhouettes": {
+        "recommended": ["A-Line Lehenga", "Anarkali Suit", "Embellished Corset with Flared Skirt"],
+        "necklines": ["Boat Neck", "Off-Shoulder", "Statement Collar"],
+        "avoid": ["Mermaid Cut", "Bodycon Skirt"]
+      },
+      "fabrics": ["Velvet", "Organza", "Silk Brocade"],
+      "accessories": {
+        "jewelry_tone": "Silver / Diamond / Platinum",
+        "bag_style": "Potli Bag with Pearl Detailing",
+        "footwear": ["Pointed Juttis", "Platform Heels"]
+      },
+      "styling_tip": "Draw all visual attention to the upper body with intricate dupatta work or statement neckline embroidery."
+    },
+
+    "Cool__Pear__Interview": {
+      "palette": {
+        "primary": ["#1A252C", "#2C3E50", "#34495E"],
+        "secondary": ["#E8EEF5", "#FFFFFF"],
+        "avoid": ["#D4A373", "#CC5500"]
+      },
+      "silhouettes": {
+        "recommended": ["Structured Shoulder Blazer & A-Line Skirt", "Straight Trouser & Peplum Blouse"],
+        "necklines": ["Boat Neck", "Pointed Collar"],
+        "avoid": ["Tight Pencil Skirt", "Pleated Hip Pants"]
+      },
+      "fabrics": ["Polyester Crepe", "Ponte", "Wool Blend"],
+      "accessories": {
+        "jewelry_tone": "Silver Minimal Studs",
+        "bag_style": "Laptop Briefcase / Tote",
+        "footwear": ["Pointed Pumps", "Block Heel Loafers"]
+      },
+      "styling_tip": "Padded blazer shoulders help balance wider hip proportions effortlessly."
+    },
+
+    "Cool__Pear__Casual": {
+      "palette": {
+        "primary": ["#2B4C7E", "#5B82A6", "#4A6B6C"],
+        "secondary": ["#EAF0F6", "#DDE5ED"],
+        "avoid": ["#E07A5F"]
+      },
+      "silhouettes": {
+        "recommended": ["Boat-neck Top & Wide-Leg Jeans", "A-Line Denim Skirt", "Ruffled Blouse"],
+        "necklines": ["Boat Neck", "Cowl Neck"],
+        "avoid": ["Skinny Jeans with Tight Crop Top"]
+      },
+      "fabrics": ["Cotton", "Chambray", "Knit"],
+      "accessories": {
+        "jewelry_tone": "Silver Chains",
+        "bag_style": "Canvas Tote",
+        "footwear": ["Flats", "Platform Sneakers"]
+      },
+      "styling_tip": "Pair statement sleeves or bright tops with dark, clean-cut wide-leg trousers."
+    },
+
+    "Neutral__Rectangle__Casual": {
+      "palette": {
+        "primary": ["#696969", "#708090", "#8B8B8B", "#A0522D"],
+        "secondary": ["#F5F5DC", "#DCDCDC", "#EAEAEA"],
+        "avoid": []
+      },
+      "silhouettes": {
+        "recommended": ["Peplum Top", "Ruffled Tiered Dress", "Belted Jumpsuit"],
+        "necklines": ["V-Neck", "Sweetheart", "Round Neck"],
+        "avoid": ["Shapeless Boxy Tunics"]
+      },
+      "fabrics": ["Linen", "Textured Cotton", "Denim"],
+      "accessories": {
+        "jewelry_tone": "Rose Gold / Mixed Metal",
+        "bag_style": "Belt Bag / Crossbody",
+        "footwear": ["Sneakers", "Ankle Boots", "Loafers"]
+      },
+      "styling_tip": "Use belts, ruffles, and layers to create visual curves and dimension."
+    },
+
+    "Neutral__Rectangle__Interview": {
+      "palette": {
+        "primary": ["#1F2937", "#374151", "#4B5563"],
+        "secondary": ["#F3F4F6", "#FFFFFF"],
+        "avoid": []
+      },
+      "silhouettes": {
+        "recommended": ["Double-Breasted Blazer & Straight Trousers", "Belted Shirt Dress"],
+        "necklines": ["Lapel Collar", "V-Neck"],
+        "avoid": ["Unstructured Cardigan"]
+      },
+      "fabrics": ["Cotton Twill", "Structured Crepe"],
+      "accessories": {
+        "jewelry_tone": "Rose Gold Watch & Pendant",
+        "bag_style": "Structured Tote",
+        "footwear": ["Oxford Shoes", "Medium Heels"]
+      },
+      "styling_tip": "Double-breasted jackets add structure across shoulders and bust to shape silhouette."
+    },
+
+    "Warm__InvertedTriangle__Casual": {
+      "palette": {
+        "primary": ["#C8813A", "#D4AF37", "#6B705C"],
+        "secondary": ["#FEFAE0", "#F4F1DE"],
+        "avoid": ["#7B68EE"]
+      },
+      "silhouettes": {
+        "recommended": ["V-Neck Top with Flared/Wide-Leg Pants", "A-Line Skirt", "Printed Pants"],
+        "necklines": ["V-Neck", "Deep Scoop Neck"],
+        "avoid": ["Shoulder Pads", "Boat Neck", "Off-Shoulder"]
+      },
+      "fabrics": ["Rayon", "Cotton", "Printed Silk"],
+      "accessories": {
+        "jewelry_tone": "Gold Waist Chain",
+        "bag_style": "Hip Crossbody",
+        "footwear": ["Strappy Sandals", "Espadrilles"]
+      },
+      "styling_tip": "Keep top simple and solid; add bright colors, prints, or volume to lower half."
+    },
+
+    "Cool__Apple__Casual": {
+      "palette": {
+        "primary": ["#1F2937", "#2D3748", "#1A365D"],
+        "secondary": ["#E2E8F0", "#EDF2F7"],
+        "avoid": ["#FFD700", "#FF6347"]
+      },
+      "silhouettes": {
+        "recommended": ["Empire Waist Dress", "Flowy Tunic", "Open Front Long Cardigan"],
+        "necklines": ["V-Neck", "Vertical Striped Collar"],
+        "avoid": ["Tight Crop Tops", "High-Waist Belted Pants"]
+      },
+      "fabrics": ["Flowy Georgette", "Soft Viscose", "Chiffon"],
+      "accessories": {
+        "jewelry_tone": "Long Silver Pendant Necklace",
+        "bag_style": "Shoulder Bag",
+        "footwear": ["Low Wedge Sandals", "Ballet Flats"]
+      },
+      "styling_tip": "Empire waistlines sit right under the bust (the narrowest point), creating an elongated vertical line."
+    }
+  },
+
+  "fallback_rule": {
+    "palette": {
+      "primary": ["#2D3748", "#4A5568", "#718096"],
+      "secondary": ["#EDF2F7", "#FFFFFF"],
+      "avoid": []
+    },
+    "silhouettes": {
+      "recommended": ["Classic Straight Fit", "Wrap Style", "A-Line Cut"],
+      "necklines": ["V-Neck", "Round Neck"],
+      "avoid": ["Extreme Oversized or Ultra-Skinny Fits"]
+    },
+    "fabrics": ["Cotton", "Viscose Blend", "Denim"],
+    "accessories": {
+      "jewelry_tone": "Silver or Gold Minimalist",
+      "bag_style": "Structured Shoulder Bag",
+      "footwear": ["Classic Flats", "Clean Sneakers"]
+    },
+    "styling_tip": "Stick to classic tailored cuts and timeless neutral colors for effortless style."
+  }
+}
